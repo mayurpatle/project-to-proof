@@ -1,0 +1,14 @@
+{
+  "name": "project-to-proof",
+  "owner": { "name": "mayurpatle", "url": "https://github.com/mayurpatle" },
+  "metadata": { "description": "Evidence-backed interview packs from your own code." },
+  "plugins": [
+    {
+      "name": "project-to-proof",
+      "source": "./",
+      "description": "Turn a code project into resume bullets, interview stories, likely questions and a LinkedIn post, with a file or commit behind every claim.",
+      "version": "0.1.0",
+      "license": "MIT"
+    }
+  ]
+}

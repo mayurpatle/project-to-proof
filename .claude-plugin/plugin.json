@@ -1,0 +1,9 @@
+{
+  "name": "project-to-proof",
+  "description": "Turn a code project into evidence-backed resume bullets, STAR interview stories, likely interview questions and a LinkedIn post. Every claim links to a real file or commit.",
+  "version": "0.1.0",
+  "author": { "name": "mayurpatle", "url": "https://github.com/mayurpatle" },
+  "license": "MIT",
+  "homepage": "https://github.com/mayurpatle/project-to-proof",
+  "keywords": ["resume", "interview", "job-search", "career", "java", "spring-boot", "linkedin"]
+}
